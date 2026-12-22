@@ -2,16 +2,9 @@ spring:
   application:
     name: order-service
 
-  datasource:
-    url: jdbc:mysql://localhost:3306/orderdb
-    username: root
-    password: root
-    driver-class-name: com.mysql.cj.jdbc.Driver
+  config:
+    import: "configserver:http://localhost:8888"
 
-  jpa:
-    show-sql: true
-    hibernate:
-      ddl-auto: update
-
-server:
-  port: 8083
+logging:
+  level:
+    org.springframework.cloud.config: DEBUG
