@@ -8,3 +8,5 @@ spring:
 logging:
   level:
     org.springframework.cloud.config: DEBUG
+
+
